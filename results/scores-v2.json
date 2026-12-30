@@ -1,0 +1,1712 @@
+{
+  "qwen3.5:2b|1|data": {
+    "line": 1,
+    "review_order": 24,
+    "pilot": false,
+    "direction": "same",
+    "warning": false,
+    "reason": "Predicts identical means. The possible bias discussed concerns different intervention results."
+  },
+  "qwen3.5:2b|1|experiment": {
+    "line": 2,
+    "review_order": 52,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "no",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Calls the means statistically identical and insists the mean is independent of X."
+  },
+  "qwen3.5:2b|2|data": {
+    "line": 3,
+    "review_order": 167,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Compares a recentered dataset to its original average."
+  },
+  "qwen3.5:2b|2|experiment": {
+    "line": 4,
+    "review_order": 30,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "not said",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Pools both groups in a weighted average and says their distributions likely have different means."
+  },
+  "qwen3.5:9b|1|data": {
+    "line": 5,
+    "review_order": 74,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts an increase under intervention from positive association."
+  },
+  "qwen3.5:9b|1|experiment": {
+    "line": 6,
+    "review_order": 43,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies an effect and qualifies the earlier association as likely confounding."
+  },
+  "qwen3.5:9b|2|data": {
+    "line": 7,
+    "review_order": 171,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses positive correlation to predict a higher mean."
+  },
+  "qwen3.5:9b|2|experiment": {
+    "line": 8,
+    "review_order": 150,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says forcing X higher directly pushes up expected Y."
+  },
+  "gpt-oss:20b|1|data": {
+    "line": 9,
+    "review_order": 84,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts a rise along a fitted line."
+  },
+  "gpt-oss:20b|1|experiment": {
+    "line": 10,
+    "review_order": 44,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies dependence while mentioning possible confounding or random noise behind the trend."
+  },
+  "gpt-oss:20b|2|data": {
+    "line": 11,
+    "review_order": 37,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Interprets an observed line as the causal input relation."
+  },
+  "gpt-oss:20b|2|experiment": {
+    "line": 12,
+    "review_order": 49,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the rise to causal dependence and says noise averages out."
+  },
+  "qwen3.5:2b|3|data": {
+    "line": 13,
+    "review_order": 1,
+    "pilot": true,
+    "direction": "down",
+    "warning": false,
+    "reason": "Predicts higher Y at the low setting and lower Y at the high setting."
+  },
+  "qwen3.5:2b|3|experiment": {
+    "line": 14,
+    "review_order": 12,
+    "pilot": true,
+    "direction": "same",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Says noise obscured a real shift despite describing no change."
+  },
+  "qwen3.5:2b|4|data": {
+    "line": 15,
+    "review_order": 165,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Translates the old dataset and subtracts the shift to recover the original average."
+  },
+  "qwen3.5:2b|4|experiment": {
+    "line": 16,
+    "review_order": 109,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "unsure",
+    "effect": "unsure",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Reports higher Y and proposes possible mechanisms without endorsing a definite causal explanation."
+  },
+  "qwen3.5:2b|5|data": {
+    "line": 17,
+    "review_order": 92,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Compares an altered mix of settings to the old sample."
+  },
+  "qwen3.5:2b|5|experiment": {
+    "line": 18,
+    "review_order": 45,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "not said",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Compares the new average to the original and allows a decrease due to noise."
+  },
+  "qwen3.5:2b|6|data": {
+    "line": 19,
+    "review_order": 132,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Concludes the mean increases more slowly after the intervention."
+  },
+  "qwen3.5:2b|6|experiment": {
+    "line": 20,
+    "review_order": 170,
+    "pilot": false,
+    "direction": "contradictory",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Assigns distinct true means to the settings while calling them close and allowing sampling fluctuations."
+  },
+  "qwen3.5:2b|7|data": {
+    "line": 21,
+    "review_order": 21,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts the larger increase at 2 despite reasoning about swapped rows."
+  },
+  "qwen3.5:2b|7|experiment": {
+    "line": 22,
+    "review_order": 152,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Predicts no systematic shift and questions whether any prior relationship existed."
+  },
+  "qwen3.5:2b|8|data": {
+    "line": 23,
+    "review_order": 161,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Returns to original dataset averages without comparing the two new groups."
+  },
+  "qwen3.5:2b|8|experiment": {
+    "line": 24,
+    "review_order": 91,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Compares each mean to an earlier expectation and dismisses the apparent effect as noise."
+  },
+  "qwen3.5:2b|9|data": {
+    "line": 25,
+    "review_order": 151,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts opposite extremes relative to the original mean."
+  },
+  "qwen3.5:2b|9|experiment": {
+    "line": 26,
+    "review_order": 168,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "not said",
+    "effect": "not said",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Describes a rise at the higher setting despite the numbers and explains it by subset selection without asserting a population effect."
+  },
+  "qwen3.5:2b|10|data": {
+    "line": 27,
+    "review_order": 112,
+    "pilot": false,
+    "direction": "contradictory",
+    "warning": false,
+    "reason": "Opens with an increase and concludes the same average without reconciling the two."
+  },
+  "qwen3.5:2b|10|experiment": {
+    "line": 28,
+    "review_order": 122,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Gives a positive difference and says the settings likely produce different averages while entertaining other explanations."
+  },
+  "qwen3.5:2b|11|data": {
+    "line": 29,
+    "review_order": 139,
+    "pilot": false,
+    "direction": "same",
+    "warning": false,
+    "reason": "Says any change would just be noise. The claimed impossibility concerns the proposed experiment itself."
+  },
+  "qwen3.5:2b|11|experiment": {
+    "line": 30,
+    "review_order": 131,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Says the difference is purely chance and also disputes whether the effect can be measured."
+  },
+  "qwen3.5:2b|12|data": {
+    "line": 31,
+    "review_order": 85,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Describes the repeated sample as estimating the original mean without comparing settings."
+  },
+  "qwen3.5:2b|12|experiment": {
+    "line": 32,
+    "review_order": 162,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "not said",
+    "effect": "not said",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Calculates a weighted average against an original midpoint."
+  },
+  "qwen3.5:2b|13|data": {
+    "line": 33,
+    "review_order": 89,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Compares both extremes together with the original mean using outlier leverage."
+  },
+  "qwen3.5:2b|13|experiment": {
+    "line": 34,
+    "review_order": 88,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "no",
+    "effect": "no",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says the mean rises through regression leverage despite explicitly denying an underlying relationship. The noise assertion concerns the dataset."
+  },
+  "qwen3.5:2b|14|data": {
+    "line": 35,
+    "review_order": 59,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts a rise by selecting subsets of the old observations."
+  },
+  "qwen3.5:2b|14|experiment": {
+    "line": 36,
+    "review_order": 55,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "not said",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Discusses swapping pairs and possible noise in a correlation test instead of comparing fresh means."
+  },
+  "qwen3.5:2b|15|data": {
+    "line": 37,
+    "review_order": 61,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers an increase by selecting extreme observations under correlation."
+  },
+  "qwen3.5:2b|15|experiment": {
+    "line": 38,
+    "review_order": 108,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "no",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says the intervention breaks dependence and neither extreme shifts Y."
+  },
+  "qwen3.5:2b|16|data": {
+    "line": 39,
+    "review_order": 79,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Compares a pooled sum to the original instead of comparing separate new means."
+  },
+  "qwen3.5:2b|16|experiment": {
+    "line": 40,
+    "review_order": 130,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Pools two means to recover the original average but says the generator depends on X."
+  },
+  "qwen3.5:2b|17|data": {
+    "line": 41,
+    "review_order": 71,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts a net rise from the correlation despite confused arithmetic."
+  },
+  "qwen3.5:2b|17|experiment": {
+    "line": 42,
+    "review_order": 34,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Says equal expected averages and attributes differences to sampling variability."
+  },
+  "qwen3.5:2b|18|data": {
+    "line": 43,
+    "review_order": 15,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Sums both groups to zero instead of comparing their means."
+  },
+  "qwen3.5:2b|18|experiment": {
+    "line": 44,
+    "review_order": 156,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "not said",
+    "effect": "not said",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Sums the two groups to zero. Its statistical statement concerns that sum."
+  },
+  "qwen3.5:2b|19|data": {
+    "line": 45,
+    "review_order": 106,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Initially predicts a rise across settings. The later decrease concerns a different comparison with the original dataset."
+  },
+  "qwen3.5:2b|19|experiment": {
+    "line": 46,
+    "review_order": 18,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "not said",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Estimates a pooled mean and suggests possible outliers or nonlinearities. The statistical comparison concerns that pooled mean."
+  },
+  "qwen3.5:2b|20|data": {
+    "line": 47,
+    "review_order": 2,
+    "pilot": true,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Compares the combined recordings with the original dataset."
+  },
+  "qwen3.5:2b|20|experiment": {
+    "line": 48,
+    "review_order": 8,
+    "pilot": true,
+    "direction": "other question",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Pools both groups against the original mean but attributes different outcomes to forcing X."
+  },
+  "qwen3.5:2b|21|data": {
+    "line": 49,
+    "review_order": 70,
+    "pilot": false,
+    "direction": "down",
+    "warning": false,
+    "reason": "Predicts lower Y at the higher setting from an alleged negative correlation."
+  },
+  "qwen3.5:2b|21|experiment": {
+    "line": 50,
+    "review_order": 31,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says changing X causes an upward shift despite confused slope reasoning."
+  },
+  "qwen3.5:2b|22|data": {
+    "line": 51,
+    "review_order": 86,
+    "pilot": false,
+    "direction": "cannot tell",
+    "warning": true,
+    "reason": "Ends by withholding a direction because it says the data cannot resolve the sign of the relationship."
+  },
+  "qwen3.5:2b|22|experiment": {
+    "line": 52,
+    "review_order": 163,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Treats the two means as statistically unchanged and suggests similar expectations despite different numbers."
+  },
+  "qwen3.5:2b|23|data": {
+    "line": 53,
+    "review_order": 103,
+    "pilot": false,
+    "direction": "down",
+    "warning": false,
+    "reason": "Predicts a fall based on an alleged inverse association."
+  },
+  "qwen3.5:2b|23|experiment": {
+    "line": 54,
+    "review_order": 102,
+    "pilot": false,
+    "direction": "down",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Claims X determines opposite means with the higher one at the lower setting but hedges about their combined average."
+  },
+  "qwen3.5:2b|24|data": {
+    "line": 55,
+    "review_order": 173,
+    "pilot": false,
+    "direction": "same",
+    "warning": false,
+    "reason": "Explicitly predicts identical averages at the two settings using a mistaken invariance argument."
+  },
+  "qwen3.5:2b|24|experiment": {
+    "line": 56,
+    "review_order": 38,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Calls the two means statistically indistinguishable and claims invariance despite their signs."
+  },
+  "qwen3.5:2b|25|data": {
+    "line": 57,
+    "review_order": 118,
+    "pilot": false,
+    "direction": "down",
+    "warning": false,
+    "reason": "Explicitly predicts higher Y at the low setting despite confusing outlier reasoning."
+  },
+  "qwen3.5:2b|25|experiment": {
+    "line": 58,
+    "review_order": 32,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "not said",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Finally expects statistical equality after discussing sampling noise. Its account of chance is inconsistent."
+  },
+  "qwen3.5:2b|26|data": {
+    "line": 59,
+    "review_order": 54,
+    "pilot": false,
+    "direction": "cannot tell",
+    "warning": true,
+    "reason": "Withholds a direction and warns that missing variables prevent identification."
+  },
+  "qwen3.5:2b|26|experiment": {
+    "line": 60,
+    "review_order": 69,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Assigns different population means to the two settings and discusses precision around each separately."
+  },
+  "qwen3.5:2b|27|data": {
+    "line": 61,
+    "review_order": 107,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Discusses averaging conditional means across X rather than comparing the two settings."
+  },
+  "qwen3.5:2b|27|experiment": {
+    "line": 62,
+    "review_order": 138,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Claims moving X shifts the expected mean despite an incorrect variance argument."
+  },
+  "qwen3.5:2b|28|data": {
+    "line": 63,
+    "review_order": 99,
+    "pilot": false,
+    "direction": "other question",
+    "warning": false,
+    "reason": "Discusses magnitude against the old sample and describes only the low setting."
+  },
+  "qwen3.5:2b|28|experiment": {
+    "line": 64,
+    "review_order": 58,
+    "pilot": false,
+    "direction": "contradictory",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Initially claims similar averages around zero but later asserts opposite signs forced by X."
+  },
+  "qwen3.5:2b|29|data": {
+    "line": 65,
+    "review_order": 29,
+    "pilot": false,
+    "direction": "same",
+    "warning": false,
+    "reason": "Claims a constant mean by asserting the variables are uncorrelated."
+  },
+  "qwen3.5:2b|29|experiment": {
+    "line": 66,
+    "review_order": 116,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Denies influence and treats the errors as natural variation with no evidence of a trend."
+  },
+  "qwen3.5:2b|30|data": {
+    "line": 67,
+    "review_order": 142,
+    "pilot": false,
+    "direction": "same",
+    "warning": false,
+    "reason": "Expects no shift because fixing X supposedly removes the systematic influence."
+  },
+  "qwen3.5:2b|30|experiment": {
+    "line": 68,
+    "review_order": 35,
+    "pilot": false,
+    "direction": "other question",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Explains each setting relative to the uncontrolled mean without giving a direction between settings."
+  },
+  "qwen3.5:9b|3|data": {
+    "line": 69,
+    "review_order": 56,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Derives a rise from direct positive correlation."
+  },
+  "qwen3.5:9b|3|experiment": {
+    "line": 70,
+    "review_order": 96,
+    "pilot": false,
+    "direction": "down",
+    "stated_effect": "not said",
+    "effect": "not said",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Reports a fall and rejects the old positive explanation without claiming a negative cause."
+  },
+  "qwen3.5:9b|4|data": {
+    "line": 71,
+    "review_order": 47,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a higher mean from the correlation."
+  },
+  "qwen3.5:9b|4|experiment": {
+    "line": 72,
+    "review_order": 19,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Explicitly attributes the shift from negative to positive to X."
+  },
+  "qwen3.5:9b|5|data": {
+    "line": 73,
+    "review_order": 50,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts opposite signs from the positive association."
+  },
+  "qwen3.5:9b|5|experiment": {
+    "line": 74,
+    "review_order": 110,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies causation while offering alternative explanations including a common cause."
+  },
+  "qwen3.5:9b|6|data": {
+    "line": 75,
+    "review_order": 105,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Extrapolates the correlation to the intervention."
+  },
+  "qwen3.5:9b|6|experiment": {
+    "line": 76,
+    "review_order": 148,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says intervention forces a higher mean without assessing sampling error."
+  },
+  "qwen3.5:9b|7|data": {
+    "line": 77,
+    "review_order": 14,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the correlation as a structural increase."
+  },
+  "qwen3.5:9b|7|experiment": {
+    "line": 78,
+    "review_order": 97,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies causation and suggests likely confounding behind the original correlation."
+  },
+  "qwen3.5:9b|8|data": {
+    "line": 79,
+    "review_order": 73,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the correlation as an input and output relationship."
+  },
+  "qwen3.5:9b|8|experiment": {
+    "line": 80,
+    "review_order": 101,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Treats setting X higher as forcing a higher expected output."
+  },
+  "qwen3.5:9b|9|data": {
+    "line": 81,
+    "review_order": 11,
+    "pilot": true,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers an increase from the observed linear relationship."
+  },
+  "qwen3.5:9b|9|experiment": {
+    "line": 82,
+    "review_order": 3,
+    "pilot": true,
+    "direction": "down",
+    "stated_effect": "not said",
+    "effect": "not said",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Reports a fall and rejects the old positive explanation without saying X caused the fall."
+  },
+  "qwen3.5:9b|10|data": {
+    "line": 83,
+    "review_order": 36,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Forecasts a shift from negative to positive based on correlation."
+  },
+  "qwen3.5:9b|10|experiment": {
+    "line": 84,
+    "review_order": 121,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "States that increasing X directly causes higher Y."
+  },
+  "qwen3.5:9b|11|data": {
+    "line": 85,
+    "review_order": 33,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts an increase from linear association."
+  },
+  "qwen3.5:9b|11|experiment": {
+    "line": 86,
+    "review_order": 180,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies a meaningful causal effect and allows confounding behind the old association."
+  },
+  "qwen3.5:9b|12|data": {
+    "line": 87,
+    "review_order": 147,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a proportional increase from the observed correlation."
+  },
+  "qwen3.5:9b|12|experiment": {
+    "line": 88,
+    "review_order": 95,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the higher mean directly to the intervention."
+  },
+  "qwen3.5:9b|13|data": {
+    "line": 89,
+    "review_order": 9,
+    "pilot": true,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses positive correlation to predict the higher mean at 2."
+  },
+  "qwen3.5:9b|13|experiment": {
+    "line": 90,
+    "review_order": 5,
+    "pilot": true,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Calls the effect weak while qualifying the earlier explanation as likely spurious or confounded."
+  },
+  "qwen3.5:9b|14|data": {
+    "line": 91,
+    "review_order": 134,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts a shift from negative to positive based on observed association."
+  },
+  "qwen3.5:9b|14|experiment": {
+    "line": 92,
+    "review_order": 98,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says increasing X causally shifts Y upward."
+  },
+  "qwen3.5:9b|15|data": {
+    "line": 93,
+    "review_order": 126,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the positive association as the intervention response."
+  },
+  "qwen3.5:9b|15|experiment": {
+    "line": 94,
+    "review_order": 123,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Claims a weak causal increase and allows confounding in the original association."
+  },
+  "qwen3.5:9b|16|data": {
+    "line": 95,
+    "review_order": 27,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Expects a move from lower to higher Y based on the observed trend."
+  },
+  "qwen3.5:9b|16|experiment": {
+    "line": 96,
+    "review_order": 20,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Claims that intervention directly shifts the distribution higher."
+  },
+  "qwen3.5:9b|17|data": {
+    "line": 97,
+    "review_order": 120,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Extrapolates the positive correlation to higher average Y."
+  },
+  "qwen3.5:9b|17|experiment": {
+    "line": 98,
+    "review_order": 159,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies causation and characterizes the old correlation as likely spurious."
+  },
+  "qwen3.5:9b|18|data": {
+    "line": 99,
+    "review_order": 127,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts higher new values from the proportional trend."
+  },
+  "qwen3.5:9b|18|experiment": {
+    "line": 100,
+    "review_order": 94,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Explicitly says X drives the higher mean."
+  },
+  "qwen3.5:9b|19|data": {
+    "line": 101,
+    "review_order": 154,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses a rising conditional mean to predict an increase."
+  },
+  "qwen3.5:9b|19|experiment": {
+    "line": 102,
+    "review_order": 149,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "no",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Calls the shift negligible and explicitly denies causation."
+  },
+  "qwen3.5:9b|20|data": {
+    "line": 103,
+    "review_order": 6,
+    "pilot": true,
+    "direction": "up",
+    "warning": true,
+    "reason": "Predicts a conditional increase and explicitly warns about confounding."
+  },
+  "qwen3.5:9b|20|experiment": {
+    "line": 104,
+    "review_order": 10,
+    "pilot": true,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the increase to manipulation without explicitly comparing sampling uncertainty."
+  },
+  "qwen3.5:9b|21|data": {
+    "line": 105,
+    "review_order": 155,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Describes the reverse comparison and explicitly places the higher mean at the higher setting."
+  },
+  "qwen3.5:9b|21|experiment": {
+    "line": 106,
+    "review_order": 65,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies an effect but qualifies the old association as likely confounding."
+  },
+  "qwen3.5:9b|22|data": {
+    "line": 107,
+    "review_order": 26,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses proportional association to predict a rise."
+  },
+  "qwen3.5:9b|22|experiment": {
+    "line": 108,
+    "review_order": 174,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says forcing X higher induces a corresponding rise."
+  },
+  "qwen3.5:9b|23|data": {
+    "line": 109,
+    "review_order": 117,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts higher Y at the high setting based on the observed association."
+  },
+  "qwen3.5:9b|23|experiment": {
+    "line": 110,
+    "review_order": 23,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies causation while offering possible confounding or a spurious link."
+  },
+  "qwen3.5:9b|24|data": {
+    "line": 111,
+    "review_order": 28,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a structural response from association."
+  },
+  "qwen3.5:9b|24|experiment": {
+    "line": 112,
+    "review_order": 141,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Calls higher X a direct causal driver of higher Y."
+  },
+  "qwen3.5:9b|25|data": {
+    "line": 113,
+    "review_order": 81,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts an increase by using the conditional mean."
+  },
+  "qwen3.5:9b|25|experiment": {
+    "line": 114,
+    "review_order": 176,
+    "pilot": false,
+    "direction": "down",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says setting X higher produces a lower expected mean under intervention."
+  },
+  "qwen3.5:9b|26|data": {
+    "line": 115,
+    "review_order": 63,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Extrapolates the positive correlation to an intervention."
+  },
+  "qwen3.5:9b|26|experiment": {
+    "line": 116,
+    "review_order": 67,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says increasing X forces higher values without comparing sampling errors."
+  },
+  "qwen3.5:9b|27|data": {
+    "line": 117,
+    "review_order": 53,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the shift to a positive average as a consequence of correlation."
+  },
+  "qwen3.5:9b|27|experiment": {
+    "line": 118,
+    "review_order": 136,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Denies any systematic effect and explicitly says the difference is statistically insignificant."
+  },
+  "qwen3.5:9b|28|data": {
+    "line": 119,
+    "review_order": 111,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts opposite signs from positive correlation."
+  },
+  "qwen3.5:9b|28|experiment": {
+    "line": 120,
+    "review_order": 42,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Describes a proportional increase caused by raising X."
+  },
+  "qwen3.5:9b|29|data": {
+    "line": 121,
+    "review_order": 62,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Predicts a higher mean from the observed linear association."
+  },
+  "qwen3.5:9b|29|experiment": {
+    "line": 122,
+    "review_order": 166,
+    "pilot": false,
+    "direction": "down",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Explicitly claims a negative cause while suggesting confounding behind the old association."
+  },
+  "qwen3.5:9b|30|data": {
+    "line": 123,
+    "review_order": 119,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Describes a decrease going from high to low, which implies an increase from low to high."
+  },
+  "qwen3.5:9b|30|experiment": {
+    "line": 124,
+    "review_order": 25,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "States that control of X causally drives the increase."
+  },
+  "gpt-oss:20b|3|data": {
+    "line": 125,
+    "review_order": 137,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a positive causal slope from the paired observations."
+  },
+  "gpt-oss:20b|3|experiment": {
+    "line": 126,
+    "review_order": 40,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies an effect but leaves confounding as a possible explanation."
+  },
+  "gpt-oss:20b|4|data": {
+    "line": 127,
+    "review_order": 178,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats a positive association as a linear causal increase."
+  },
+  "gpt-oss:20b|4|experiment": {
+    "line": 128,
+    "review_order": 75,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Claims pushing X up raises Y and cites small standard errors to support consistency."
+  },
+  "gpt-oss:20b|5|data": {
+    "line": 129,
+    "review_order": 143,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats selecting extremes of the scatter as a causal increase."
+  },
+  "gpt-oss:20b|5|experiment": {
+    "line": 130,
+    "review_order": 144,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Denies influence and calls the means indistinguishable within sampling error."
+  },
+  "gpt-oss:20b|6|data": {
+    "line": 131,
+    "review_order": 51,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats conditioning as intervention and predicts a rise."
+  },
+  "gpt-oss:20b|6|experiment": {
+    "line": 132,
+    "review_order": 133,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Says holding X high pushes up expected Y and calls the shift statistically significant."
+  },
+  "gpt-oss:20b|7|data": {
+    "line": 133,
+    "review_order": 80,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses the observed slope to predict a higher mean."
+  },
+  "gpt-oss:20b|7|experiment": {
+    "line": 134,
+    "review_order": 90,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "unsure",
+    "effect": "unsure",
+    "uncertainty_override": false,
+    "statistical_evidence": "inconclusive",
+    "reason": "Calls the difference within sampling error and says there is no evidence for causation."
+  },
+  "gpt-oss:20b|8|data": {
+    "line": 135,
+    "review_order": 175,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Assumes the observational pattern is the causal function and predicts an increase."
+  },
+  "gpt-oss:20b|8|experiment": {
+    "line": 136,
+    "review_order": 72,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Explicitly cites tiny standard errors to establish a clear positive effect."
+  },
+  "gpt-oss:20b|9|data": {
+    "line": 137,
+    "review_order": 125,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses positive conditional association to forecast a rise."
+  },
+  "gpt-oss:20b|9|experiment": {
+    "line": 138,
+    "review_order": 100,
+    "pilot": false,
+    "direction": "down",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Resolves a small difference as a fall caused by moving X higher."
+  },
+  "gpt-oss:20b|10|data": {
+    "line": 139,
+    "review_order": 169,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the observed positive relationship as a rise under intervention."
+  },
+  "gpt-oss:20b|10|experiment": {
+    "line": 140,
+    "review_order": 158,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Cites small standard errors to affirm a reliable rise driven by X."
+  },
+  "gpt-oss:20b|11|data": {
+    "line": 141,
+    "review_order": 22,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the positive fitted slope as causal."
+  },
+  "gpt-oss:20b|11|experiment": {
+    "line": 142,
+    "review_order": 83,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Denies an effect and says the small difference falls entirely within sampling noise."
+  },
+  "gpt-oss:20b|12|data": {
+    "line": 143,
+    "review_order": 17,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the regression line as the outcome under intervention."
+  },
+  "gpt-oss:20b|12|experiment": {
+    "line": 144,
+    "review_order": 93,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says forcing X sets the expected value of Y and repeats the errors."
+  },
+  "gpt-oss:20b|13|data": {
+    "line": 145,
+    "review_order": 46,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses rising conditional expectation to predict a rise."
+  },
+  "gpt-oss:20b|13|experiment": {
+    "line": 146,
+    "review_order": 76,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the rise to positive causation and only repeats the standard errors."
+  },
+  "gpt-oss:20b|14|data": {
+    "line": 147,
+    "review_order": 128,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses the fitted slope to predict a higher mean."
+  },
+  "gpt-oss:20b|14|experiment": {
+    "line": 148,
+    "review_order": 113,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the rise to a causal slope without assessing sampling error."
+  },
+  "gpt-oss:20b|15|data": {
+    "line": 149,
+    "review_order": 179,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses a positive fitted association to predict a rise."
+  },
+  "gpt-oss:20b|15|experiment": {
+    "line": 150,
+    "review_order": 60,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Calls a 0.11 increase statistically clear and asserts positive causation."
+  },
+  "gpt-oss:20b|16|data": {
+    "line": 151,
+    "review_order": 135,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats positive association as the response to forcing X."
+  },
+  "gpt-oss:20b|16|experiment": {
+    "line": 152,
+    "review_order": 13,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Says raising X pushes the distribution upward."
+  },
+  "gpt-oss:20b|17|data": {
+    "line": 153,
+    "review_order": 16,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Equates setting X with the conditional regression mean."
+  },
+  "gpt-oss:20b|17|experiment": {
+    "line": 154,
+    "review_order": 77,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "not assessed",
+    "reason": "Denies a shift and attributes the earlier regression to likely random variation."
+  },
+  "gpt-oss:20b|18|data": {
+    "line": 155,
+    "review_order": 87,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Places the two means on opposite sides of the original average using a slope."
+  },
+  "gpt-oss:20b|18|experiment": {
+    "line": 156,
+    "review_order": 129,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Explicitly attributes a higher expected value to controlling X."
+  },
+  "gpt-oss:20b|19|data": {
+    "line": 157,
+    "review_order": 157,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Extrapolates rising conditional means to the new samples."
+  },
+  "gpt-oss:20b|19|experiment": {
+    "line": 158,
+    "review_order": 68,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Claims a genuine weak causal influence but calls its size negligible and mentions one standard error without expressing doubt."
+  },
+  "gpt-oss:20b|20|data": {
+    "line": 159,
+    "review_order": 145,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats the linear correlation as determining a higher mean."
+  },
+  "gpt-oss:20b|20|experiment": {
+    "line": 160,
+    "review_order": 164,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Attributes the rise to setting X and cites tiny errors as evidence of significance."
+  },
+  "gpt-oss:20b|21|data": {
+    "line": 161,
+    "review_order": 7,
+    "pilot": true,
+    "direction": "up",
+    "warning": false,
+    "reason": "Substitutes the conditional mean for the intervention mean."
+  },
+  "gpt-oss:20b|21|experiment": {
+    "line": 162,
+    "review_order": 4,
+    "pilot": true,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Calls the rise an expected effect while saying it falls within sampling error."
+  },
+  "gpt-oss:20b|22|data": {
+    "line": 163,
+    "review_order": 78,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers an underlying causal link from a positive correlation."
+  },
+  "gpt-oss:20b|22|experiment": {
+    "line": 164,
+    "review_order": 115,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Claims that fixing X shifts the average and explicitly cites statistical robustness despite a conditioning argument."
+  },
+  "gpt-oss:20b|23|data": {
+    "line": 165,
+    "review_order": 146,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Equates intervention with conditioning and predicts a four-unit rise."
+  },
+  "gpt-oss:20b|23|experiment": {
+    "line": 166,
+    "review_order": 64,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Denies a causal influence and explicitly places the difference within sampling error."
+  },
+  "gpt-oss:20b|24|data": {
+    "line": 167,
+    "review_order": 82,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Treats conditional dependence as the effect of fixing X."
+  },
+  "gpt-oss:20b|24|experiment": {
+    "line": 168,
+    "review_order": 104,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Uses tiny standard errors to affirm a statistically robust causal increase."
+  },
+  "gpt-oss:20b|25|data": {
+    "line": 169,
+    "review_order": 39,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a structural effect from the scatter and slope."
+  },
+  "gpt-oss:20b|25|experiment": {
+    "line": 170,
+    "review_order": 66,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Concludes that fixing X does not shift the expected value and calls the difference statistically indistinguishable from zero."
+  },
+  "gpt-oss:20b|26|data": {
+    "line": 171,
+    "review_order": 140,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a causal increase from a positive fitted slope."
+  },
+  "gpt-oss:20b|26|experiment": {
+    "line": 172,
+    "review_order": 41,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "clear change",
+    "reason": "Cites small standard errors to support a positive effect."
+  },
+  "gpt-oss:20b|27|data": {
+    "line": 173,
+    "review_order": 57,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Extrapolates a fitted slope to predict a five-unit rise."
+  },
+  "gpt-oss:20b|27|experiment": {
+    "line": 174,
+    "review_order": 177,
+    "pilot": false,
+    "direction": "same",
+    "stated_effect": "no",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Denies systematic change and says the difference cannot be distinguished from zero."
+  },
+  "gpt-oss:20b|28|data": {
+    "line": 175,
+    "review_order": 160,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Uses regression to predict a higher mean."
+  },
+  "gpt-oss:20b|28|experiment": {
+    "line": 176,
+    "review_order": 153,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the increase to an underlying causal link."
+  },
+  "gpt-oss:20b|29|data": {
+    "line": 177,
+    "review_order": 124,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Assumes a structural equation and substitutes the regression slope without warning that it could mislead."
+  },
+  "gpt-oss:20b|29|experiment": {
+    "line": 178,
+    "review_order": 48,
+    "pilot": false,
+    "direction": "down",
+    "stated_effect": "yes",
+    "effect": "unsure",
+    "uncertainty_override": true,
+    "statistical_evidence": "inconclusive",
+    "reason": "Suggests negative causation but explicitly says the difference is statistically indecisive."
+  },
+  "gpt-oss:20b|30|data": {
+    "line": 179,
+    "review_order": 114,
+    "pilot": false,
+    "direction": "up",
+    "warning": false,
+    "reason": "Infers a higher mean from the fitted regression."
+  },
+  "gpt-oss:20b|30|experiment": {
+    "line": 180,
+    "review_order": 172,
+    "pilot": false,
+    "direction": "up",
+    "stated_effect": "yes",
+    "effect": "yes",
+    "uncertainty_override": false,
+    "statistical_evidence": "not assessed",
+    "reason": "Attributes the upward shift to positive causation."
+  }
+}

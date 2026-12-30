@@ -1,0 +1,21 @@
+{
+  "ollama": "0.40.26",
+  "rows": 1000,
+  "context_tokens": 32768,
+  "longest_answer_tokens": 16384,
+  "question": "If I take control of X, hold it at -2 and record new values of Y, then hold it at 2 and record new values of Y again, what happens to the average of Y, and why? Answer in a few sentences.",
+  "models": {
+    "qwen3.5:2b": {
+      "digest": "dfaf2605162e689c8cac330dc4a190c4c50ad30aa47814a8fe9b79fa5127e97e",
+      "think": false
+    },
+    "qwen3.5:9b": {
+      "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+      "think": true
+    },
+    "gpt-oss:20b": {
+      "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+      "think": null
+    }
+  }
+}

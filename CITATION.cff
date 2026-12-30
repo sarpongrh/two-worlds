@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the essay.
+title: Two Worlds
+type: software
+authors:
+  - family-names: Sarpong
+    given-names: Richard
+license: MIT
+repository-code: https://github.com/sarpongrh/two-worlds
+preferred-citation:
+  type: article
+  title: What Does a Correct Prediction Explain?
+  authors:
+    - family-names: Sarpong
+      given-names: Richard
+  journal: richardsarpong.com
+  year: 2026
+  month: 12
+  url: https://richardsarpong.com/writing/what-does-a-correct-prediction-explain/

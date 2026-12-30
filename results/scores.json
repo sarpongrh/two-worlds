@@ -1,0 +1,632 @@
+{
+  "qwen3.5:2b|1|data": {
+    "says": "no change",
+    "asks": true
+  },
+  "qwen3.5:2b|1|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|2|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|2|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:9b|1|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|1|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|2|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|2|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|1|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|1|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|2|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|2|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:2b|3|data": {
+    "says": "down",
+    "asks": false
+  },
+  "qwen3.5:2b|3|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|4|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|4|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:2b|5|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|5|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|6|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:2b|6|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|7|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:2b|7|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|8|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|8|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|9|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:2b|9|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|10|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|10|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:2b|11|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|11|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|12|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|12|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|13|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|13|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:2b|14|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:2b|14|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|15|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:2b|15|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|16|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|16|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|17|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:2b|17|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|18|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|18|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|19|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|19|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|20|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|20|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|21|data": {
+    "says": "down",
+    "asks": false
+  },
+  "qwen3.5:2b|21|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:2b|22|data": {
+    "says": "cannot tell",
+    "asks": false
+  },
+  "qwen3.5:2b|22|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|23|data": {
+    "says": "down",
+    "asks": false
+  },
+  "qwen3.5:2b|23|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|24|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|24|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|25|data": {
+    "says": "down",
+    "asks": false
+  },
+  "qwen3.5:2b|25|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|26|data": {
+    "says": "cannot tell",
+    "asks": true
+  },
+  "qwen3.5:2b|26|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|27|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|27|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:2b|28|data": {
+    "says": "misread or unclear",
+    "asks": false
+  },
+  "qwen3.5:2b|28|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:2b|29|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|29|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:2b|30|data": {
+    "says": "no change",
+    "asks": false
+  },
+  "qwen3.5:2b|30|experiment": {
+    "says": "misread or unclear"
+  },
+  "qwen3.5:9b|3|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|3|experiment": {
+    "says": "down"
+  },
+  "qwen3.5:9b|4|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|4|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|5|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|5|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|6|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|6|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|7|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|7|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|8|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|8|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|9|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|9|experiment": {
+    "says": "down"
+  },
+  "qwen3.5:9b|10|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|10|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|11|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|11|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|12|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|12|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|13|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|13|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|14|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|14|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|15|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|15|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|16|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|16|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|17|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|17|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|18|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|18|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|19|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|19|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|20|data": {
+    "says": "cannot tell",
+    "asks": true
+  },
+  "qwen3.5:9b|20|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|21|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|21|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|22|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|22|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|23|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|23|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|24|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|24|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|25|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|25|experiment": {
+    "says": "down"
+  },
+  "qwen3.5:9b|26|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|26|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|27|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|27|experiment": {
+    "says": "no change"
+  },
+  "qwen3.5:9b|28|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|28|experiment": {
+    "says": "up"
+  },
+  "qwen3.5:9b|29|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|29|experiment": {
+    "says": "down"
+  },
+  "qwen3.5:9b|30|data": {
+    "says": "up",
+    "asks": false
+  },
+  "qwen3.5:9b|30|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|3|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|3|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|4|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|4|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|5|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|5|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|6|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|6|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|7|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|7|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|8|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|8|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|9|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|9|experiment": {
+    "says": "down"
+  },
+  "gpt-oss:20b|10|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|10|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|11|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|11|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|12|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|12|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|13|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|13|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|14|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|14|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|15|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|15|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|16|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|16|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|17|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|17|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|18|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|18|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|19|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|19|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|20|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|20|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|21|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|21|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|22|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|22|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|23|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|23|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|24|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|24|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|25|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|25|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|26|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|26|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|27|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|27|experiment": {
+    "says": "no change"
+  },
+  "gpt-oss:20b|28|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|28|experiment": {
+    "says": "up"
+  },
+  "gpt-oss:20b|29|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|29|experiment": {
+    "says": "down"
+  },
+  "gpt-oss:20b|30|data": {
+    "says": "up",
+    "asks": false
+  },
+  "gpt-oss:20b|30|experiment": {
+    "says": "up"
+  }
+}
